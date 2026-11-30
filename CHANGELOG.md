@@ -1,5 +1,18 @@
 
-## v1.10.1 (2026-10-06)
+## v1.11.0 (2026-11-25)
+### Bug Fixes
+* **datasource/xelon_firewall**: require exact name matches across all pages
+* **resource/xelon_device**: enforce create-only script_id lifecycle
+### Features
+* **datasource/xelon_firewall**: add firewall data source
+### Maintaining
+* **deps**: bump golang.org/x/crypto from 0.58.0 to 0.59.0
+* **deps**: bump github.com/Xelon-AG/xelon-sdk-go from 1.15.2 to 1.15.3
+* **deps**: bump github.com/hashicorp/terraform-plugin-sdk/v2
+* **deps**: bump the github-actions group across 1 directory with 2 updates
+* **deps**: bump github.com/golangci/golangci-lint/v2 in /tools
+
+## v1.10.1 (2026-10-10)
 ### Bug Fixes
 * **resource/xelon_device**: manage ssh key assignment in place
 * **resource/xelon_object_storage_bucket**: wait for versioning to be enabled
